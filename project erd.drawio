@@ -1,0 +1,50 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Solve It ERD" id="0">
+    <mxGraphModel dx="1022" dy="660" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="crime" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;strokeWidth=2;strokeColor=#1a9850;fontSize=12;" value="&lt;b&gt;CRIME&lt;/b&gt;&lt;br&gt;# crime id&lt;br&gt;* crime type&lt;br&gt;* committed date&lt;br&gt;* prison&lt;br&gt;o behavior&lt;br&gt;* start date&lt;br&gt;* end date" vertex="1">
+          <mxGeometry height="158" width="160" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="suspect" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;strokeWidth=2;strokeColor=#4a90d9;fontSize=12;" value="&lt;b&gt;SUSPECT&lt;/b&gt;&lt;br&gt;# suspect id&lt;br&gt;* first_name&lt;br&gt;* last_name&lt;br&gt;* sex&lt;br&gt;* age&lt;br&gt;o height&lt;br&gt;o hair color&lt;br&gt;o eye color&lt;br&gt;o facial hair&lt;br&gt;o tattoos&lt;br&gt;o glasses&lt;br&gt;o scars&lt;br&gt;o feet size&lt;br&gt;o image" vertex="1">
+          <mxGeometry height="270" width="160" x="360" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gang" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;strokeWidth=2;strokeColor=#d9822b;fontSize=12;" value="&lt;b&gt;GANG&lt;/b&gt;&lt;br&gt;# gang id&lt;br&gt;* name&lt;br&gt;* territory&lt;br&gt;o criminal speciality&lt;br&gt;* symbol" vertex="1">
+          <mxGeometry height="126" width="160" x="680" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;fontSize=11;fontStyle=2;labelBackgroundColor=none;startArrow=ERmany;startSize=14;startFill=0;" value="committed by">
+          <mxGeometry relative="1" x="0.25" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="200" y="130" as="sourcePoint" />
+            <mxPoint x="280" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;fontSize=11;fontStyle=2;labelBackgroundColor=none;startArrow=none;dashed=1;dashPattern=6 4;" value="committed">
+          <mxGeometry relative="1" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="280" y="130" as="sourcePoint" />
+            <mxPoint x="360" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;fontSize=11;fontStyle=2;labelBackgroundColor=none;startArrow=ERmany;startSize=14;startFill=0;dashed=1;dashPattern=6 4;" value="a member of">
+          <mxGeometry relative="1" x="0.25" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="520" y="130" as="sourcePoint" />
+            <mxPoint x="600" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;fontSize=11;fontStyle=2;labelBackgroundColor=none;startArrow=none;" value="have">
+          <mxGeometry relative="1" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="600" y="130" as="sourcePoint" />
+            <mxPoint x="680" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" parent="1" style="text;html=1;fontSize=11;" value="# unique identifier&amp;nbsp;&lt;div&gt;&amp;nbsp;* mandatory&amp;nbsp;&lt;/div&gt;&lt;div&gt;&amp;nbsp;o optional&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="400" x="30" y="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
